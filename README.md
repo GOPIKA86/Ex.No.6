@@ -491,6 +491,10 @@ The experiment showed that prompt quality directly affects the quality of AI-gen
 
 AI tools were helpful in generating code, identifying errors, suggesting optimizations, analyzing complexity, and creating test cases. However, the generated code still required human review and execution.
 
+## CONCLUSION
+
+AI tools can assist programmers throughout the software development process, from code generation to debugging and testing. However, AI-generated code should not be accepted without verification.
+
 ## RESULT
 
 Python, C, and Java programs for IoT sensor data processing were successfully generated using AI-assisted programming.
@@ -499,6 +503,4 @@ The programs were debugged, optimized, analyzed for complexity, and tested using
 
 Thus, the experiment successfully demonstrated the use of effective AI prompting throughout the programming and debugging workflow.
 
-## CONCLUSION
 
-AI tools can assist programmers throughout the software development process, from code generation to debugging and testing. However, AI-generated code should not be accepted without verification.
